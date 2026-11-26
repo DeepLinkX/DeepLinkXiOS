@@ -34,7 +34,4 @@ void main() {
       });
     });
   });
-
-  // TODO: UnitTests for url_launcher related methods
-  // TODO: UnitTests for android_intent_plus related methods
 }
