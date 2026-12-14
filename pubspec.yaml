@@ -1,5 +1,5 @@
 name: deeplink_x_ios
-description: "iOS implementation of the deeplink_x plugin."
+description: "iOS implementation of deeplink_x for Flutter. Checks URL schemes and opens apps, store listings and web links."
 version: 0.2.0
 
 repository: https://github.com/DeeplinkX/DeeplinkXiOS
