@@ -1,6 +1,6 @@
 name: deeplink_x_ios
 description: "iOS implementation of deeplink_x for Flutter. Checks URL schemes and opens apps, store listings and web links."
-version: 0.2.0
+version: 0.2.1
 
 repository: https://github.com/DeeplinkX/DeeplinkXiOS
 
@@ -11,7 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  deeplink_x_platform_interface: ^0.1.1
+  deeplink_x_platform_interface: ^0.1.2
   url_launcher: ^6.3.3
 
 dev_dependencies:

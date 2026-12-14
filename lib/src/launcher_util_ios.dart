@@ -13,6 +13,10 @@ class LauncherUtilIOS extends LauncherUtilPlatform {
       url_launcher.launchUrl(uri, mode: url_launcher.LaunchMode.externalApplication);
 
   @override
+  Future<bool> launchNativeUrl(Uri uri, {String? packageName}) async =>
+      url_launcher.launchUrl(uri, mode: url_launcher.LaunchMode.externalNonBrowserApplication);
+
+  @override
   Future<bool> launchAppByScheme(String scheme) async =>
       url_launcher.launchUrl(Uri.parse('$scheme://'), mode: url_launcher.LaunchMode.externalApplication);
 

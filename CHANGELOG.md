@@ -1,3 +1,9 @@
+## 0.2.1
+
+### Fixed
+
+* Require an external non-browser application for native HTTP and HTTPS handoffs.
+
 ## 0.2.0
 
 ### Breaking Changes

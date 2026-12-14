@@ -48,6 +48,11 @@ void main() {
     expect(recording.launchedUrl, uri.toString());
     expect(recording.mode, PreferredLaunchMode.externalApplication);
 
+    expect(await plugin.launchNativeUrl(uri), isTrue);
+    expect(recording.launchedUrl, uri.toString());
+    expect(recording.mode, PreferredLaunchMode.externalNonBrowserApplication);
+    expect(await plugin.launchNativeUrl(Uri.http('example.org')), isFalse);
+
     expect(await plugin.launchAppByScheme('example'), isFalse);
     expect(recording.launchedUrl, 'example://');
     expect(recording.mode, PreferredLaunchMode.externalApplication);
